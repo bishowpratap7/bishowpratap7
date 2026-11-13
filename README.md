@@ -4,7 +4,7 @@
 
 I'm a senior software engineer and platform engineer with 8+ years building and securing cloud platforms: Kubernetes on AWS EKS, Java/Spring Boot microservices, and application security (SAST/DAST, DevSecOps) for HIPAA-regulated healthcare systems. Currently at Deloitte (remote).
 
-I also run a small network of self-updating websites — **the Desk Network** — covering developer news, world news, stocks, security vulnerabilities, famous outages, deals, food and style. Every desk updates itself around the clock and links to its sources.
+I also run a small network of self-updating websites — **the Desk Network** — covering developer news, world news, Nepal news & the diaspora, stocks, security vulnerabilities, famous outages, deals, food and style. Every desk updates itself around the clock and links to its sources.
 
 ## 🤖 Now: AI / ML
 
@@ -22,6 +22,7 @@ I'm learning AI/ML **in public** — going from platform engineering toward AI e
 | [Museum of Outages](https://bishowpratap7.github.io/museumofoutages/) | The most famous tech outages in history, exhibit by exhibit — CrowdStrike, Facebook's BGP outage, the AWS typo |
 | [The Stock Desk](https://bishowpratap7.github.io/thestockdesk/) | Stock deep dives by country: 5-year price history, returns, trend, volatility & behavior for 60 big stocks |
 | [The World Desk](https://bishowpratap7.github.io/theworlddesk/) | World news today: wars & conflicts, politics & policy, global economy |
+| [The Nepal Desk](https://bishowpratap7.github.io/thenepaldesk/) | Nepal news today: top headlines, Kathmandu politics & policy, Nepalis abroad (the diaspora) & Nepali-language headlines |
 | [Scroll Patrol](https://bishowpratap7.github.io/scrollpatrol/) | Trending social posts, memes and funny internet chaos, arrested hourly |
 | [The Shopping Desk](https://bishowpratap7.github.io/theshoppingdesk/) | Daily deals & gift ideas: finds under $25, beauty, home & cozy picks |
 | [The Cozy Desk](https://bishowpratap7.github.io/thecozydesk/) | Cozy places, nightly comfort rituals, gentle journaling prompts & cute breaks |
