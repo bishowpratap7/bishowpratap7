@@ -13,7 +13,18 @@ I'm learning AI/ML **in public** — going from platform engineering toward AI e
 - **[AI Engineer Journey](https://github.com/bishowpratap7/ai-engineer-journey)** — the full log: weekly experiments, builds (StackTrace AI, vLLM on Kubernetes) and honest numbers
 - First experiment underway: *What AI can actually run in 4 GB of RAM?* — local LLM benchmarks on small hardware
 
+## 🛠️ Products & builds
+
+Each of these exists to solve one specific problem — and each says what it is honestly, including its status:
+
+- **BootBase** — a production-ready Spring Boot starter kit (auth, Stripe billing, Flyway migrations, Docker/Kubernetes, CI) so a new SaaS skips its first two weeks of plumbing. Built and verified end to end; not yet listed for sale.
+- **EKS Audit Service** — a fixed-price ($900, 5-day) Kubernetes & AppSec assessment for teams who know their cluster has drift but have no time to audit it themselves. Offer package built (40+ point checklist, report template, offer page); not yet published.
+- **[I Only Trust You](https://ionlytrustyou.com)** — a private journaling app (Spring Boot + React) built because journal apps should be a locked book, not a social feed. Live since Nov 2026; free. The landing page is public — the journal itself is behind a login, because it is a private journal.
+- **Seventeen Years Away** — my memoir of returning to Nepal after 17 years in the US, published on Amazon KDP (Nov 2026). Written because some stories only make sense when you go back.
+
 ## 🗂️ The Desk Network — live sites
+
+*Why these exist: each desk is a working demo of the automation I do professionally — a self-updating site that scans, writes, and publishes itself on GitHub Actions with no server and no login. Pick any one and check it live; they update around the clock.*
 
 | Desk | What it does |
 |---|---|
